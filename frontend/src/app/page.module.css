@@ -1,0 +1,50 @@
+.page {
+  min-height: 100vh;
+  display: grid;
+  place-items: center;
+  padding: 2rem;
+  background: #f4f6f8;
+  color: #17212b;
+  font-family: Arial, Helvetica, sans-serif;
+}
+
+.card {
+  width: min(100%, 38rem);
+  padding: 2.5rem;
+  border: 1px solid #dce3e8;
+  border-radius: 1rem;
+  background: #fff;
+  box-shadow: 0 1rem 3rem rgb(23 33 43 / 8%);
+}
+
+.card h1 {
+  margin: 0 0 1rem;
+  font-size: clamp(2.5rem, 8vw, 4rem);
+}
+
+.eyebrow {
+  color: #426b5b;
+  font-size: 0.8rem;
+  font-weight: 700;
+  letter-spacing: 0.12em;
+  text-transform: uppercase;
+}
+
+.backend {
+  margin: 1.5rem 0;
+  overflow-wrap: anywhere;
+}
+
+.card a {
+  display: inline-block;
+  border-radius: 0.5rem;
+  padding: 0.8rem 1rem;
+  background: #175c45;
+  color: #fff;
+  font-weight: 700;
+  text-decoration: none;
+}
+
+.card a:hover {
+  background: #104832;
+}

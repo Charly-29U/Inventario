@@ -1,0 +1,22 @@
+﻿services:
+  postgres:
+    image: postgres:17
+    container_name: inventario-postgres
+    restart: unless-stopped
+    environment:
+      POSTGRES_DB: inventario
+      POSTGRES_USER: inventario_dev
+      # Credencial ficticia únicamente para desarrollo local. Reemplazar en otros entornos.
+      POSTGRES_PASSWORD: inventario_dev
+    ports:
+      - "5432:5432"
+    volumes:
+      - inventario-postgres-data:/var/lib/postgresql/data
+    healthcheck:
+      test: ["CMD-SHELL", "pg_isready -U inventario_dev -d inventario"]
+      interval: 5s
+      timeout: 5s
+      retries: 10
+
+volumes:
+  inventario-postgres-data:

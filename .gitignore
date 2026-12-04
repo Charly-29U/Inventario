@@ -1,0 +1,15 @@
+# Local bootstrap scratch generated during initialization
+/frontend-bootstrap-tmp/
+/backend-bootstrap-tmp/
+/backend-bootstrap-tmp.zip
+
+# Dependency and build output
+/frontend/node_modules/
+/frontend/.next/
+/backend/target/
+
+# Local environment files; keep example files versionable
+**/.env
+**/.env.local
+**/.env.*.local
+!**/.env.example
